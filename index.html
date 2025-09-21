@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tamil Selvan T — Portfolio</title>
+  <meta name="description" content="Portfolio of Tamil Selvan T — Full Stack Developer / Designer" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav-wrap" id="header">
+    <nav class="container nav">
+      <a class="brand" href="#hero">TAMIL SELVAN T</a>
+
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#resume" class="nav-link">Resume</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text reveal">
+        <h1>Hi, I’m <span class="accent">Tamil Selvan T</span></h1>
+        <p class="lead">MCA Student &amp; Full-Stack Developer — building accessible, performant web applications.</p>
+        <div class="hero-ctas">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn ghost" href="resume.pdf" download>Download Resume</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal">
+        <!-- Replace with your actual portrait image if you have one -->
+        <img src="https://picsum.photos/seed/profile/480/480" alt="Portrait" class="profile-img" />
+        <div class="card-meta">
+          <p><strong>Location:</strong> Chennai, India</p>
+          <p><strong>Email:</strong> <button id="copyEmail" class="link-btn">tamilselvant1408@gmail.com</button></p>
+          <p><strong>Role:</strong> MCA Student / Developer</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">About Me</h2>
+      <div class="about-grid">
+        <div class="reveal">
+          <!-- Replace the paragraph below with a short summary from your resume -->
+          <p>
+            I am a motivated MCA student at Hindustan Institute of Technology and Science with hands-on experience building front-end projects and researching web security topics such as phishing detection. I focus on building clean UIs, writing maintainable code, and learning new technologies.
+          </p>
+
+          <!-- Replace or expand these items with exact resume/skills -->
+          <ul>
+            <li><strong>Languages:</strong> Python, Java, JavaScript (ES6+), HTML5, CSS3</li>
+            <li><strong>Frameworks / Tools:</strong> React, Next.js, Node.js, Express, Git, Docker, Figma</li>
+            <li><strong>Interests:</strong> Web Security, Machine Learning, Frontend Development</li>
+          </ul>
+        </div>
+
+        <div class="skills-card reveal">
+          <h3>Quick Skills</h3>
+          <div class="skill">
+            <label>JavaScript</label>
+            <div class="bar"><span style="width:85%"></span></div>
+          </div>
+          <div class="skill">
+            <label>React</label>
+            <div class="bar"><span style="width:80%"></span></div>
+          </div>
+          <div class="skill">
+            <label>Python</label>
+            <div class="bar"><span style="width:75%"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section bg-alt">
+    <div class="container">
+      <h2 class="section-title reveal">Selected Projects</h2>
+      <p class="muted reveal">A few highlights. Click a card to view details.</p>
+
+      <div class="projects-grid">
+        <!-- Project 1: Edit title, desc, image, and link to your repo or demo -->
+        <article class="project-card reveal" data-title="Expense Tracker" data-desc="Client-side expense tracker with charts and localStorage." data-img="https://picsum.photos/id/1005/800/500" data-link="#">
+          <img src="https://picsum.photos/id/1005/600/380" alt="Expense Tracker screenshot">
+          <div class="proj-body">
+            <h3>Expense Tracker</h3>
+            <p class="muted">HTML, CSS, JavaScript</p>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card reveal" data-title="Chatbot UX" data-desc="Conversational UI prototype with FAQ routing." data-img="https://picsum.photos/id/1011/800/500" data-link="#">
+          <img src="https://picsum.photos/id/1011/600/380" alt="Chatbot screenshot">
+          <div class="proj-body">
+            <h3>Chatbot UX</h3>
+            <p class="muted">React, Node.js</p>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card reveal" data-title="Phishing Detector" data-desc="ML pipeline to detect phishing attempts in cloud environments." data-img="https://picsum.photos/id/1020/800/500" data-link="#">
+          <img src="https://picsum.photos/id/1020/600/380" alt="Phishing Detector">
+          <div class="proj-body">
+            <h3>Phishing Detector</h3>
+            <p class="muted">Python, Machine Learning</p>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card reveal" data-title="Portfolio Site" data-desc="This portfolio: responsive, accessible and deploy-ready." data-img="https://picsum.photos/id/1018/800/500" data-link="#">
+          <img src="https://picsum.photos/id/1018/600/380" alt="Portfolio screenshot">
+          <div class="proj-body">
+            <h3>Portfolio Site</h3>
+            <p class="muted">HTML, CSS, JavaScript</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="centered reveal">
+        <a class="btn" href="#contact">Let's talk</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT MODAL -->
+  <div id="projModal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <div class="modal-body">
+        <img id="modalImg" alt="Project preview" src="" />
+        <div class="modal-info">
+          <h3 id="modalTitle"></h3>
+          <p id="modalDesc"></p>
+          <div class="modal-actions">
+            <a id="modalLink" class="btn" href="#" target="_blank" rel="noopener">View Project</a>
+            <button id="modalCloseBtn" class="btn ghost">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESUME -->
+  <section id="resume" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Resume</h2>
+
+      <!-- ==== RESUME DETAILS (fill these from your resume) ==== -->
+      <!-- Replace the contents below with the exact text from your resume.pdf -->
+      <div class="resume-grid reveal">
+        <div class="card">
+          <h3>Personal</h3>
+          <p><strong>Name:</strong> Tamil Selvan T</p>
+          <p><strong>Email:</strong> tamilselvant1408@gmail.com</p>
+          <p><strong>Location:</strong> Chennai, India</p>
+          <p><strong>Registration No:</strong> 24CP2160027</p>
+        </div>
+
+        <div class="card">
+          <h3>Education</h3>
+          <p><strong>MCA</strong> — Hindustan Institute of Technology and Science</p>
+          <p>Year: (Add your passing year)</p>
+        </div>
+
+        <div class="card">
+          <h3>Experience & Internships</h3>
+          <ul>
+            <li>Frontend Development — Internship (describe where & when)</li>
+            <li>Research — Web Security & Phishing Detection (brief description)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Certifications & Achievements</h3>
+          <ul>
+            <li>Certification or Award (replace with actual items)</li>
+            <li>Certification or Award</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="centered reveal" style="margin-top:1rem">
+        <!-- ensure resume.pdf is in the project folder to enable download -->
+        <a class="btn" href="resume.pdf" download>Download Full Resume (PDF)</a>
+      </div>
+      <!-- ==== END RESUME DETAILS ==== -->
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section bg-alt">
+    <div class="container">
+      <h2 class="section-title reveal">Contact</h2>
+      <div class="contact-grid">
+        <form id="contactForm" class="card reveal">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" id="name" required />
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" id="email" required />
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea name="message" id="message" rows="6" required></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn">Send Message</button>
+            <button type="reset" class="btn ghost">Reset</button>
+          </div>
+
+          <p class="muted small">This form opens your email client. Replace with a backend or form provider to accept messages directly.</p>
+        </form>
+
+        <aside class="card reveal">
+          <h3>Get in touch</h3>
+          <p class="muted">Prefer email? <button id="copyEmail2" class="link-btn">tamilselvant1408@gmail.com</button></p>
+          <p><strong>Location:</strong> Chennai, India</p>
+          <p><strong>Availability:</strong> Open to internships & projects</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> Tamil Selvan T — Built with care.</p>
+      <div class="social">
+        <!-- Replace # with your profile links -->
+        <a href="https://github.com/Tamilselvan-14" aria-label="GitHub">GitHub</a>
+        <a href="https://www.linkedin.com/in/tamil-selvan-t-215994372" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
